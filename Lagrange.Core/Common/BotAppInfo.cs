@@ -42,17 +42,20 @@ public class BotAppInfo
         Os = "Linux",
         Kernel = "Linux",
         VendorOs = "linux",
-        CurrentVersion = "3.2.15-30366",
+        CurrentVersion = "3.2.27-47354",
         MiscBitmap = 32764,
         PtVersion = "2.0.0",
         SsoVersion = 19,
         PackageName = "com.tencent.qq",
         WtLoginSdk = "nt.wtlogin.0.0.1",
         AppId = 1600001615,
-        SubAppId = 537258424,
-        AppIdQrCode = 13697054,
-        AppClientVersion = 30366,
-        
+        // SubAppId / AppIdQrCode read from QQ Linux 3.2.27 package.json
+        // (appid.linux = "537314197"). The newer (latest.json) convention
+        // sets AppIdQrCode == SubAppId rather than the legacy 13697054.
+        SubAppId = 537314197,
+        AppIdQrCode = 537314197,
+        AppClientVersion = 47354,
+
         MainSigMap = 169742560,
         SubSigMap = 0,
         NTLoginType = 1
